@@ -76,6 +76,9 @@ test('homepage gallery features Escape from Hwaseong', async () => {
   assert.match(html, /https:\/\/escape-from-hwaseong\.web\.app\//);
   assert.match(html, /gallery\/escape-from-hwaseong\.png/);
   await access(new URL('gallery/escape-from-hwaseong.png', ROOT));
+  assert.match(html, /https:\/\/escape-from-hwaseong-2\.web\.app\//);
+  assert.match(html, /gallery\/escape-from-hwaseong-2\.jpg/);
+  await access(new URL('gallery/escape-from-hwaseong-2.jpg', ROOT));
 });
 
 test('homepage gallery features the cognitive experiment homepage', async () => {
